@@ -1,0 +1,79 @@
+css
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container layout */
+.cipherstudio-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Sidebar styling */
+.sidebar {
+  width: 220px;
+  background: #f5f5f5;
+  border-right: 1px solid #ccc;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.file-item {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.buttons button {
+  display: block;
+  margin-top: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Editor + preview area */
+.editor-area {
+  flex: 1;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Force Sandpack internal containers to fill height */
+.sp-wrapper,
+.sp-layout,
+.sp-editor,
+.sp-preview {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* The key fix 👇 */
+.sp-code-editor {
+  flex: 1 !important;
+  height: 100% !important;
+}
+
+.sp-editor-container,
+.sp-codemirror,
+.cm-editor {
+  height: 100% !important;
+}
+
+.cm-scroller {
+  min-height: 100% !important;
+}
+
+/* Optional – make sure scrolling behaves well */
+.sp-layout {
+  overflow: hidden !important;
+}
+
